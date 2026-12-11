@@ -1,3 +1,7 @@
+# Entornos virtuales accidentales
+.venv/
+venv/
+
 # IDEs y Editores
 .idea/
 .vscode/
@@ -25,9 +29,9 @@ backend-core/build/
 node_modules/
 frontend-web/dist/
 frontend-web/.angular/
-service-notifications/dist/
+service-events/dist/
+coverage/
 npm-debug.log*
 
 # Docker y datos locales
 infrastructure/data/
-EOF
